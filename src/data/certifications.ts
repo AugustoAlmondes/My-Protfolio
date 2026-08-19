@@ -2,6 +2,11 @@ import type { CertificationItem } from "../types/certification";
 
 export const certifications: CertificationItem[] = [
     {
+        name: 'Curso de Angular',
+        issuer: 'loiane.training',
+        date: '2026'
+    },
+    {
         name: 'Solução de IA no Github',
         issuer: 'Fundação Bradesco',
         date: '2025'
@@ -46,4 +51,4 @@ export const certifications: CertificationItem[] = [
         issuer: 'Prime Cursos',
         date: '2023'
     },
-];
+];  

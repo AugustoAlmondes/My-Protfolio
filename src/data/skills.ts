@@ -3,7 +3,7 @@ import type { Skill } from "../types/skill";
 export const skills: Skill[] = [
     {
         name: 'Front-end',
-        technologies: ['HTML', 'CSS', 'React.js', 'Tailwind', 'Bootstrap']
+        technologies: ['HTML', 'CSS', 'React.js', 'Tailwind', 'Bootstrap', "Angular"]
     },
     {
         name: 'Design',
@@ -26,3 +26,4 @@ export const skills: Skill[] = [
         technologies: ['JavaScript', 'TypeScript', 'Python', 'C']
     },
 ]
+

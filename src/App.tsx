@@ -22,7 +22,7 @@ export default function App() {
       sm:px-6 sm:py-12           
       md:px-20 md:py-16           
       lg:px-30 lg:py-20            
-      2xl:px-80`}>
+      2xl:px-60`}>
 
       {/* Fundos (mantidos iguais) */}
       <div className='absolute inset-0 bg-[#070B1C] z-0'></div>

@@ -28,7 +28,7 @@ export default function Skills() {
                         transition={{ duration: 0.4, delay: index/15 }}
                     >
                         <h3 className="text-new-pink text-base sm:text-lg mb-1 sm:mb-2">{skill.name}</h3>
-                        <p className="text-white text-xs sm:text-sm">
+                        <p className="text-white text-[10px] sm:text-[12px]">
                             {skill.technologies.join(', ')}
                         </p>
                     </motion.div>
@@ -51,10 +51,11 @@ export default function Skills() {
 
                 <div className="w-full flex flex-wrap justify-center gap-3 sm:gap-4 md:gap-5">
                     {[
-                        "html,css,react,next,tailwind,bootstrap",
-                        "figma,photoshop,nodejs,express,nest,prisma",
-                        "git,github,vercel,netlify,docker,mysql,supabase",
-                        "postgresql,mongodb,js,ts,c,python"
+                        "html,css,react,angular,next",
+                        "tailwind,bootstrap,figma,photoshop,nodejs,express",
+                        "nest,prisma,git,github,vercel,netlify",
+                        "docker,mysql,supabase,postgresql,mongodb",
+                        "js,ts,c,python",
                     ].map((icons, index) => (
                         <motion.div
                             key={index}

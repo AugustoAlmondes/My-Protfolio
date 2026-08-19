@@ -50,7 +50,7 @@ export default function About() {
                     transition={{ delay: 0.6 }}
                 >
                     <span className="text-new-pink">{`<p> `}</span>
-                    Desenvolvedor Front-End com formação técnica em Administração e graduação em Sistemas de Informação em andamento. Tenho experiência em projetos práticos com React.js, consumo de APIs RESTful e desenvolvimento de interfaces responsivas. Domínio de ferramentas como Figma, Git/GitHub e Vite, além de conhecimentos em Back-End (Node.js e NestJS) e bancos de dados (MySQL e PostgreSQL). Comprometido, colaborativo e em constante busca por aprendizado em tecnologias modernas.
+                    Desenvolvedor Front-End com formação técnica em Administração e graduado em Sistemas de Informação pela Universidade Federal do Piauí. Tenho experiência em projetos práticos com React.js, Angular, consumo de APIs RESTful e desenvolvimento de interfaces responsivas. Domínio de ferramentas como Figma, Git/GitHub e Vite, além de conhecimentos em Back-End (Node.js e NestJS) e bancos de dados (MySQL e PostgreSQL). Comprometido, colaborativo e em constante busca por aprendizado em tecnologias modernas.
                     <span className="text-new-pink">{` </p>`}</span>
                 </motion.p>
 
