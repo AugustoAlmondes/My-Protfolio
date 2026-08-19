@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
 export default function Tech() {
     const images = [
+        "/carousel/angular.png",
         "/carousel/html.png",
         "/carousel/css.png",
         "/carousel/js.png",
