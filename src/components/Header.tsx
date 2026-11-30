@@ -26,7 +26,7 @@ export default function Header() {
     const menuItems = [
         { section: 'hero', label: 'Home' },
         { section: 'about', label: 'Sobre' },
-        { section: 'projects', label: 'Projetos' },
+        // { section: 'projects', label: 'Projetos' },
         { section: 'experience', label: 'Experiencias' },
         { section: 'contact', label: 'Contato' }
     ];

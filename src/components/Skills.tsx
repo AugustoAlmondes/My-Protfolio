@@ -49,28 +49,30 @@ export default function Skills() {
                     Minhas Habilidades
                 </motion.h1>
 
-                <div className="w-full flex flex-wrap justify-center gap-3 sm:gap-4 md:gap-5">
-                    {[
-                        "html,css,react,angular,next",
-                        "tailwind,bootstrap,figma,photoshop,nodejs,express",
-                        "nest,prisma,git,github,vercel,netlify",
-                        "docker,mysql,supabase,postgresql,mongodb",
-                        "js,ts,c,python",
-                    ].map((icons, index) => (
-                        <motion.div
-                            key={index}
-                            initial={{ scale: 0.9, opacity: 0 }}
-                            whileInView={{ scale: 1, opacity: 1 }}
-                            viewport={{ once: true }}
-                            transition={{ duration: 0.4, delay: index * 0.1 + 0.3 }}
-                        >
-                            <img
-                                src={`https://skillicons.dev/icons?i=${icons}`}
-                                alt="tech icons"
-                                className="h-8 sm:h-10 md:h-12"
-                            />
-                        </motion.div>
-                    ))}
+                <div className="w-full flex flex-col gap-4 sm:gap-5">
+                    <div className="flex flex-wrap justify-center gap-3 sm:gap-4 md:gap-5">
+                        {[
+                            "html,css,react,angular,next",
+                            "tailwind,bootstrap,figma,photoshop,nodejs,express",
+                            "nest,prisma,git,github,vercel,netlify,bitbucket",
+                            "docker,mysql,supabase,postgresql,mongodb",
+                            "js,ts,c,python,java,azure",
+                        ].map((icons, index) => (
+                            <motion.div
+                                key={index}
+                                initial={{ scale: 0.9, opacity: 0 }}
+                                whileInView={{ scale: 1, opacity: 1 }}
+                                viewport={{ once: true }}
+                                transition={{ duration: 0.4, delay: index * 0.1 + 0.3 }}
+                            >
+                                <img
+                                    src={`https://skillicons.dev/icons?i=${icons}`}
+                                    alt="tech icons"
+                                    className="h-8 sm:h-10 md:h-12"
+                                />
+                            </motion.div>
+                        ))}
+                    </div>
                 </div>
             </motion.div>
 
