@@ -15,7 +15,7 @@ export const skills: Skill[] = [
     },
     {
         name: 'Plataformas',
-        technologies: ['Git', 'Github', 'Vercel', 'Railway', 'Netlify', 'Docker', 'Azure', 'Azure DevOps']
+        technologies: ['Git', 'Github', 'Vercel', 'Railway', 'Netlify', 'Docker', 'Azure', 'Azure DevOps', 'Bitbucket']
     },
     {
         name: 'Banco de Dados',
@@ -23,7 +23,7 @@ export const skills: Skill[] = [
     },
     {
         name: 'Linguagens',
-        technologies: ['JavaScript', 'TypeScript', 'Python', 'C']
+        technologies: ['JavaScript', 'TypeScript', 'Python', 'C', 'Java']
     },
 ]
 
