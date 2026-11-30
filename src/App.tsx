@@ -3,8 +3,10 @@ import About from './components/About'
 import Contact from './components/Contact'
 import Header from './components/Header'
 import Hero from './components/Hero'
-import Projects from './components/Projects'
+// import Projects from './components/Projects'
 import Skills from './components/Skills'
+import ArtificialIntelligence from './components/ArtificialIntelligence'
+import CurrentlyStudying from './components/CurrentlyStudying'
 import Sticky from './components/Sticky'
 import { WidthProvider } from './context/useWidth/WidthContext'
 import Experience from './components/Experience'
@@ -52,8 +54,10 @@ export default function App() {
           <About />
           <Experience />
           <Education />
-          <Projects />
+          {/* <Projects /> */}
           <Skills />
+          <ArtificialIntelligence />
+          <CurrentlyStudying />
           <Contact />
         </WidthProvider>
       </div>

@@ -14,8 +14,8 @@ export const skills: Skill[] = [
         technologies: ['Node.js', 'Express', 'NestJS', 'Prisma']
     },
     {
-        name: 'Deploy',
-        technologies: ['Git', 'Github', 'Vercel', 'Railway', 'Netlify', 'Docker']
+        name: 'Plataformas',
+        technologies: ['Git', 'Github', 'Vercel', 'Railway', 'Netlify', 'Docker', 'Azure', 'Azure DevOps']
     },
     {
         name: 'Banco de Dados',
